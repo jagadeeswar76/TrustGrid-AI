@@ -81,3 +81,6 @@ TrustGrid-AI/
 ## Notes on the model
 
 The backend fits a regularized linear model with lagged generation, hour-of-day, and supplied numerical weather/context signals. Holdout residuals create a conformal-style calibrated interval. CDI measures the normalized change between recent and baseline feature-attribution vectors; OTS combines interval calibration, explanation stability, and residual quality. This is a practical, inspectable baseline, not a claim of utility-grade operational certification.
+## Author
+- **Chamala Jagadeeswara Reddy** — B.Tech CSE (AI & ML), Kalasalingam University
+-  **Kowshik Reddy** — B.Tech CSE (AI & ML), Kalasalingam University
